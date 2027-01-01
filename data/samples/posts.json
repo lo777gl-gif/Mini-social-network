@@ -1,0 +1,43 @@
+{
+  "_id": {
+    "$oid": "66b300000000000000000001"
+  },
+  "author": {
+    "_id": {
+      "$oid": "66b100000000000000000001"
+    },
+    "username": "aigerim.s",
+    "avatarUrl": "https://cdn.example.com/a/aigerim.jpg"
+  },
+  "text": "First snow at Medeu today.",
+  "media": [
+    {
+      "url": "https://cdn.example.com/p/medeu.jpg",
+      "type": "image"
+    }
+  ],
+  "createdAt": {
+    "$date": "2026-12-28T10:15:00Z"
+  },
+  "stats": {
+    "likes": 32,
+    "comments": 1
+  },
+  "latestComments": [
+    {
+      "_id": {
+        "$oid": "66b400000000000000000001"
+      },
+      "author": {
+        "_id": {
+          "$oid": "66b200000000000000000001"
+        },
+        "username": "daniyar.o"
+      },
+      "text": "Great view!",
+      "createdAt": {
+        "$date": "2026-12-28T10:40:00Z"
+      }
+    }
+  ]
+}
